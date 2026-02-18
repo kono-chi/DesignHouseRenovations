@@ -1,0 +1,727 @@
+@charset "utf-8";
+/* リンク先へスクロール機能 */
+html {
+	scroll-behavior: smooth;
+}
+body {
+	font-family: 'Noto Sans Japanese',sans-serif;
+	color: #333333;
+	font-size: 16px;
+	letter-spacing: 0.1em;
+}
+.ffNotoSerif {
+  font-family: 'Noto Serif Japanese',serif;
+}
+section {
+	margin: 0 12px;
+	padding-top: 160px;
+	text-align: justify;
+}
+.flow, .contact {
+	margin: 0;
+}
+img {
+	width: 100%;
+	height: 100%;
+}
+h2 {
+	font-size: 42px;
+	font-weight: bold;
+	text-transform: uppercase;
+	text-align: center;
+	padding-bottom: 16px;
+	letter-spacing: 0.1em;
+}
+h3::before, h3::after {
+	content: "";
+	display: block;
+	width: 60.5px;
+	height: 1px;
+	background-color: #223E69;
+}
+h3::before {
+	margin-right: 8.5px;
+}
+h3::after {
+	margin-left: 7.5px;
+}
+h3 {
+	color: #223E69;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding-bottom: 48px;
+}
+.innerWrap {
+	max-width: 1020px;
+	margin: 0 auto;
+}
+
+/* header */
+header {
+	max-width: 100%;
+  background-color: #ffffff;
+	padding: 24px 19px 24px 24px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 99;
+}
+h1 {
+	width: 400px;
+	height: auto;
+	margin-right: 50px;
+}
+.gMenu {
+	width: 630px;
+}
+.gMenu .menu {
+	display: flex;
+	justify-content: space-between;
+}
+.gMenu .menu li a {
+	padding: 2px 5px;
+}
+.gMenu .menu-btn {
+	display: none;
+}
+.gMenu .menu li a:hover {
+	background-color: #B71B26;
+	color: #ffffff;
+	transition: background-color .4s ease-in;
+}
+
+/* footer */
+footer {
+	background-color: #333333;
+}
+footer p {
+	color: #ffffff;
+	font-size: 14px;
+	padding: 24px 0;
+	text-align: center;
+	letter-spacing: 0.1em;
+}
+
+/* page top btn */
+.pageTopBtn a {
+	display: block;
+	padding: 20px 10px;
+	background-color: #333333;
+	width: 60px;
+	height: 60px;
+	margin: 0 0 0 auto;
+	position: relative;
+	right: 34px;
+	bottom: 0px;
+}
+.pageTopBtn a:hover {
+	bottom: 20px;
+	border-radius: 50%;
+	transition: bottom .4s ease-in-out;
+}
+
+/* mainvisual */
+.mainVisual {
+	height: 625px;
+}
+.mainVisual img {
+	object-fit: cover;
+}
+
+/* concept */
+.conceptTitle {
+	font-size: 28px;
+	font-weight: 500;
+	text-align: center;
+	padding-bottom: 24px;
+	letter-spacing: 0.1em;
+}
+.conceptText {
+	line-height: 2;
+}
+
+/* service */
+.listImg {
+	display: flex;
+	justify-content: space-between;
+	padding-bottom: 0;
+}
+.listImg li {
+	width: 30%;
+}
+.listImg li img {
+	aspect-ratio: 10 / 7;
+	height: auto;
+	object-fit: cover;
+	object-position: center 30% ;
+}
+h4 {
+	font-size: 24px;
+	font-weight: 500;
+	text-align: center;
+	padding: 15px 0;
+}
+.serviceText {
+	line-height: 1.5;
+}
+.listImg a {
+	display: block;
+	width: 60px;
+	text-align: right;
+	padding-right: 9px;
+	position: relative;
+	margin: 16px 0 0 auto;
+}
+.listImg a::after {
+	display: block;
+	content: "";
+	position: absolute;
+	border: 5px solid transparent;
+	border-left: 5px solid #333333;
+	left: 55px;
+	bottom: 2px;
+}
+.listImg a:hover {
+	color: #B71B26;
+	transform: scale(1.05);
+}
+.listImg a:hover::after {
+	border-left: 5px solid #B71B26;
+}
+
+/* flow */
+.flow h3 {
+	color: #B71B26;
+}
+.flow h3::before, .flow h3::after {
+	background-color: #B71B26;
+}
+.flowMain {
+	background-color: rgba(34,62,105,0.05);
+	padding: 48px 0;
+}
+.flow ul {
+	display: flex;
+	max-width: 920px;
+	justify-content: space-between;
+	margin: 0 auto;
+}
+.flow ul li:nth-child(2n-1) {
+	display: flex;
+	align-items: center;
+	width: 60px;
+	height: 280px;
+	background-color: #333333;
+	border-radius: 60px;
+	padding: 0 16px;
+}
+.flow ul li p {
+	color: #ffffff;
+	font-size: 28px;
+	letter-spacing: 0.1em;
+	font-weight: 500;
+}
+.flow ul li:nth-child(2) {
+	opacity: 60%;
+}
+.flow ul li:nth-child(4) {
+	opacity: 70%;
+}
+.flow ul li:nth-child(6) {
+	opacity: 80%;
+}
+.flow ul li:nth-child(8) {
+	opacity: 90%;
+}
+.flow .flowList {
+	padding: 0 10px;
+}
+.flow ul li:nth-child(2n-1):hover {
+	transform: scale(1.05);
+	opacity: 0.8;
+}
+
+/* Q&A */
+.qandaMain {
+	margin-top: 48px;
+}
+.qanda h3 {
+	padding-bottom: 0;
+}
+.qandaMain .circle {
+	width: 52px;
+	height: 52px;
+	border-radius: 50%;
+	color: #ffffff;
+	padding: 6px 6px 19px 9px;
+	font-size: 34px;
+	font-weight: bold;
+	line-height: 1;
+	letter-spacing: 0;
+	background-color: #333333;
+	margin-right: 10px;
+}
+.answer .circle {
+	background-color: #B71B26;
+}
+.question,.answer {
+	display: flex;
+}
+.qandaMain .text {
+	font-size: 20px;
+	line-height: 1.5;
+	max-width: 960px;
+	padding-top: 12px;
+	letter-spacing: 0.1em;
+}
+.question {
+	padding-bottom: 16px;
+}
+
+/* contact */
+.contact h3 {
+	color: #333333;
+}
+.contact h3::before, .contact h3::after {
+	background-color: #333333;
+}
+.contactMain {
+	padding: 48px 12px;
+	margin-bottom: 160px;
+	background-color: rgba(34,62,105,0.15);
+}
+form {
+	background-color: rgba(255,255,255,0.5);
+	padding: 48px 24px 48px 16px;
+	font-size: 20px;
+}
+.formRadio {
+	display: grid;
+	grid-template-rows: 24px;
+	grid-template-columns: 316px 1fr;
+	margin-bottom: 24px;
+}
+.radioBtn {
+	grid-row: 1 / 2;
+	grid-column: 2 / 3;
+	font-size: 20px;
+}
+input[type="radio"] {
+	width: 24px;
+	height: 24px;
+	vertical-align: middle;
+	margin-right: 4px;
+}
+.radioBtn label {
+	margin-right: 40px;
+	font-weight: 400;
+}
+.formMain {
+	display: grid;
+	grid-template-rows: 52px;
+	grid-template-columns: 316px 1fr 1fr;
+	margin-bottom: 24px;
+}
+.formTitle {
+	display: flex;
+	justify-content: right;
+	grid-row: 1 / 2;
+	grid-column: 1 / 2;
+	padding-right: 12px;
+	align-self: center;
+	font-weight: bold;
+}
+input[type="text"], input[type="tel"] {
+	grid-row: 1 / 2;
+	grid-column: 2 / 3;
+	background-color: #ffffff;
+	padding-left: 10px;
+	min-width: 0;
+}
+input[type="email"] {
+	grid-row: 1 / 2;
+	grid-column: 2 / 4;
+	background-color: #ffffff;
+	padding-left: 10px;
+}
+.formMainSP {
+	display: grid;
+	grid-template-rows: 52px 24px 52px;
+	grid-template-columns: 316px 1fr;
+	margin-bottom: 24px;
+}
+.formMainSP .post {
+	grid-row: 1 / 2;
+	grid-column: 2 / 3;
+}
+.formMainSP .post input[type="text"] {
+	background-color: #ffffff;
+	height: 52px;
+	width: 222px;
+	padding-left: 10px;
+}
+.formMainSP .adress {
+	grid-row: 3 / 4;
+	grid-column: 2 / 3;
+}
+.formMainSP .adress input[type="text"] {
+	height: 52px;
+	width: 100%;
+	background-color: #ffffff;
+}
+.formMainSP2 {
+	display: grid;
+	grid-template-rows: 208px;
+	grid-template-columns: 316px 1fr;
+	margin-bottom: 48px;
+}
+textarea {
+	grid-row: 1 / 2;
+	grid-column: 2 / 4;
+	background-color: #ffffff;
+	padding: 10px;
+	line-height: 1.5;
+}
+.formMainSP2 .formTitle {
+	align-self: flex-start;
+	padding-right: 80px;
+}
+.must {
+	background-color: #B71B26;
+	color: #ffffff;
+	font-size: 16px;
+	border-radius: 8px;
+	padding: 3px 12px 5px;
+	margin-left: 8px;
+	font-weight: bold;
+}
+.submitBtn {
+	background-color: #333333;
+	margin: 0 auto;
+	width: 300px;
+	height: 68px;
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding-right: 20px;
+	font-weight: bold;
+}
+input[type="submit"] {
+	color: #ffffff;
+	letter-spacing: 0.1em;
+}
+.submitBtn::after {
+	display: block;
+	content: "";
+	border: 10px solid transparent;
+	border-left: 10px solid #ffffff;
+	position: absolute;
+	right: 30px;
+	top: 25.5px;
+}
+@keyframes gradient {
+	0%{
+		background-position:0% 50%;
+	}
+    50%{
+		background-position:100% 50%;
+	}
+    100%{
+		background-position:0% 50%;
+	}
+}
+.submitBtn:hover {
+	background-image: linear-gradient(115deg,#B71B26 0%, #223E69 100%);
+	background-size: 200% 200%;
+	opacity: 0.8;
+	animation: gradient 3s ease infinite;
+	box-shadow: -3px 3px 2px;
+	border-radius: 5px;
+	transform: translate(3px);
+}
+.submitBtn:hover::after {
+	right: 20px;
+	transition: right .4s ease-in;
+}
+/* フォーカス時の変化 */
+input[type="text"]:focus,input[type="tel"]:focus,input[type="email"]:focus,textarea:focus,.formMainSP input[type="text"]:focus {
+	border: 2px solid #223E69;
+	background-color: rgba(34, 62, 105, 0.1);
+}
+
+/* レスポンシブ対応 */
+@media screen and (max-width: 768px) {
+	/* ハンバーガーメニュー実装 */
+	.gMenu {
+		position: fixed;
+		right: 0;
+		top: 0;
+		width: 100%;
+		z-index: 100;
+	}
+	.gMenu .menu-icon {
+		cursor: pointer;
+		position: absolute;
+		right: 12px;
+		top: 20px;
+		padding-top: 5px;
+		height: 12px;
+	}
+	.gMenu .menu-icon .navicon {
+		background-color: #B71B26;
+		display: block;
+		height: 2px;
+		width: 31px;
+		position: relative;
+		transition: background-color .4s ease-out;
+	}
+	.gMenu .menu-icon .navicon::before,
+	.gMenu .menu-icon .navicon::after {
+		background-color: #B71B26;
+		content: '';
+		display: block;
+ 		height: 100%;
+		width: 100%;
+ 		position: absolute;
+		transition: all .4s ease-out;
+	}
+	.gMenu .menu-icon .navicon::before {top: 10px;}
+	.gMenu .menu-icon .navicon::after {top: -10px;}
+	.gMenu .menu {
+		background-color: rgba(255,255,255,0.9);
+		overflow: hidden;
+		height: 0;
+		display: block;
+		transition: height .6s;
+		text-align: center;
+	}
+	.gMenu .menu li:first-of-type {
+		padding-top: 56px;
+	}
+	.gMenu .menu li a {
+		display: block;
+		padding: 24px 20px;
+		text-decoration: none;
+		text-transform: uppercase;
+	}
+	.gMenu .menu li a:hover {
+  		background-color: rgba(183, 27, 38, 0.5);
+		transition: all .3s ease-in;
+	}
+	.gMenu .menu-btn {
+		display: none;
+	}
+	.gMenu .menu-btn:checked ~ .menu {
+		height: 548px;
+		transition: height .6s;
+	}
+	.gMenu .menu-btn:checked ~ .menu-icon .navicon {
+		background: transparent;
+	}
+	.gMenu .menu-btn:checked ~ .menu-icon .navicon::before {
+		transform: rotate(-45deg);top: 0;
+	}
+	.gMenu .menu-btn:checked ~ .menu-icon .navicon::after {
+		transform: rotate(45deg);top: 0;
+	}
+	.gMenu .menu-icon .navicon,
+	.gMenu .menu-icon .navicon::before,
+	.gMenu .menu-icon .navicon::after {
+	  background: #B71B26;
+	}
+
+	body {
+		font-size: 14px;
+	}
+	/* header */
+	header {
+		padding: 16px 12px;
+	}
+	h1 {
+		width: 240px;
+	}
+	/* footer */
+	footer p {
+		font-size: 12px;
+		padding: 16px 0;
+		font-weight: 500;
+	}
+  /* page top Btn */
+	.pageTopBtn a {
+		width: 46px;
+		height: 46px;
+		bottom: 0;
+		right: 12px;
+	}
+	.pageTopBtn a {
+		padding: 15px 8px;
+	}
+	/* main */
+	.mainVisual {
+		height: 532px;
+		overflow: hidden;
+	}
+	.mainVisual img {
+		object-position: 52.5% top;
+		height: calc(100% + 16px); /* 画像を 16pxだけ大きく */
+	}
+	section {
+		padding-top: 80px;
+	}
+	h2 {
+		font-size: 28px;
+		padding-bottom: 8px;
+	}
+	h3 {
+		font-size: 12px;
+		padding-bottom: 24px;
+	}
+	/* concept */
+	.concept {
+		padding-top: 48px;
+	}
+	.conceptTitle {
+		font-size: 20px;
+		padding-bottom: 16px;
+	}
+	.conceptText {
+		letter-spacing: 0.096em;
+	}
+	/* servise */
+	.listImg {
+		flex-direction: column;
+	}
+	.listImg li {
+		width: 100%;
+		margin-bottom: 48px;
+	}
+	.listImg li:last-child {
+		margin-bottom: 0;
+	}
+	h4 {
+		font-size: 20px;
+		padding: 8px 0;
+	}
+	/* flow */
+	.flowMain {
+		padding: 16px 0;
+	}
+	.flow ul {
+		flex-direction: column;
+	}
+	.flow ul li:nth-child(2n-1) {
+		width: 300px;
+		height: auto;
+		padding: 8px 0;
+		margin: 0 auto;
+		justify-content: center;
+	}
+	.flow ul li:nth-child(2n) {
+		margin: 0 auto;
+	}
+	.flow ul li:nth-child(2n) img {
+		max-height: 32px;
+		max-width: 16px;
+		transform: rotate(90deg);
+	}
+	.flow ul li p {
+		font-size: 16px;
+	}
+	/* Q&A */
+	.qandaMain {
+		margin-top: 24px;
+	}
+	.qandaMain .circle {
+		width: 36px;
+		height: 36px;
+		padding: 5px 6px 10px 9px;
+		font-size: 20px;
+	}
+	.qandaMain .text {
+		padding-top: 5px;
+		font-size: 16px;
+	}
+	/* contact */
+	.contact {
+		margin: 0 0 80px 0;
+	}
+	.contactMain {
+		padding: 16px 0;
+		margin-bottom: 0;
+	}
+	.formRadio, .formMain, .formMainSP, .formMainSP2 {
+		display: block;
+	}
+	form {
+		background-color: transparent;
+		padding: 0 12px;
+		font-size: 16px;
+	}
+	.formTitle {
+		justify-content: center;
+		padding-right: 0;
+		padding-bottom: 8px;
+	}
+	.formRadio .formTitle {
+		padding-bottom: 16px;
+	}
+	input, .formMainSP .adress input[type="text"] {
+		width: 100%;
+		height: 30px;
+	}
+	.formMainSP .post input[type="text"] {
+		height: 30px;
+		width: 125px;
+		margin-bottom: 8px;
+	}
+	.must {
+		font-size: 10px;
+		padding: 4px 9px;
+		margin-left: 4px;
+	}
+	.radioBtn {
+		text-align: center;
+		padding-left: 40px;
+		font-size: 14px;
+	}
+	input[type="radio"] {
+		width: 16px;
+		height: 16px;
+	}
+	textarea {
+		width: 100%;
+		height: 120px;
+	}
+	.formMainSP2 {
+		margin-bottom: 24px;
+	}
+	.formMainSP2 .formTitle {
+		padding-right: 0;
+	}
+	.submitBtn {
+		width: 200px;
+		height: 48px;
+		text-align: center;
+		padding-right: 10px;
+	}
+	.submitBtn::after {
+		border: 6px solid transparent;
+		border-left: 6px solid #ffffff;
+		right: 10px;
+		top: 20px;
+	}
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+	.gMenu {
+		width: 480px;
+	}
+	.menu,.menu a:hover {
+		font-size: 10px;
+	}	
+}
